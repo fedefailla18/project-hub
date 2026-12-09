@@ -86,7 +86,7 @@ services:
 
   crypto-ui:
     build:
-      context: ../importer-porfolio
+      context: ../investracker-ui
       dockerfile: Dockerfile
     container_name: crypto-ui
     ports:

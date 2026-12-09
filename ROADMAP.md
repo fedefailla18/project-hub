@@ -28,7 +28,7 @@ The hub evolves from a passive documentation store into a lightweight always-ava
 | Gradio UI             | Chat interface at `localhost:7860`                                              |
 | Docker Model Runner   | Local LLM via `http://localhost:12434` — falls back to `gpt-4o-mini` gracefully |
 | Unified Docker        | `docker-compose.yml` orchestrates all workspace services                        |
-| Frontend pnpm std.    | All frontend projects (`importer-porfolio`, `wealthtrack`) standardized on pnpm |
+| Frontend pnpm std.    | All frontend projects (`investracker-ui`, `wealthtrack`) standardized on pnpm |
 
 ---
 
