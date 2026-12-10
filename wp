@@ -17,7 +17,7 @@ WEALTHTRACK_DIR="$SCRIPT_DIR/../wealthtrack"
 # Repo is named "file-importer" on GitHub; the local directory was renamed to
 # "investracker" — always use the local dir name here, not the repo name.
 CRYPTO_BACKEND_DIR="$SCRIPT_DIR/../investracker"
-CRYPTO_FRONTEND_DIR="$SCRIPT_DIR/../importer-porfolio"
+CRYPTO_FRONTEND_DIR="$SCRIPT_DIR/../investracker-ui"
 HEALTH_VAULT_DIR="$SCRIPT_DIR/../healthVault"
 CV_GEN_DIR="$SCRIPT_DIR/../cv-generator"
 COMPOSE_FILE="$SCRIPT_DIR/docker-compose.yml"
